@@ -13,9 +13,14 @@
 | [Day 2](day-02/) · Slides 48–85 | [Lab 2B · Compare ResNet-50 and ViT-B/16](day-02/lab-02b-resnet-vs-vit.ipynb) | [![Open Lab 2B in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-02/lab-02b-resnet-vs-vit.ipynb) |
 | [Day 2](day-02/) | [Lab 3 · Detect defects with YOLO11](day-02/lab-03-defect-detection.ipynb) | [![Open Lab 3 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-02/lab-03-defect-detection.ipynb) |
 | [Day 2](day-02/) | [Lab 4 · Segment defects and measure damage](day-02/lab-04-surface-segmentation.ipynb) | [![Open Lab 4 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-02/lab-04-surface-segmentation.ipynb) |
-| [Day 3](day-03/) · Slides 86–123 | Data quality and evaluation | Coming soon |
+| [Day 3](day-03/) · Slides 86–123 | [Lab 5 · Audit labels and release dataset v2](day-03/lab-05-label-audit.ipynb) | [![Open Lab 5 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-03/lab-05-label-audit.ipynb) |
+| [Day 3](day-03/) | [Lab 6 · Evaluate detections and compare retraining runs](day-03/lab-06-evaluation.ipynb) | [![Open Lab 6 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-03/lab-06-evaluation.ipynb) |
 | [Day 4](day-04/) · Slides 124–158 | Deployment and capstone | Coming soon |
 
-Open a lab in Colab and choose **Runtime → Run all**. A CPU works for Lab 1. For Lab 2 and all Day 2 labs, select a GPU under **Runtime → Change runtime type** if available.
+Open a lab in Colab and choose **Runtime → Run all**. Each notebook generates its own synthetic date images. No dataset upload or earlier notebook is required.
 
-Each lab generates its own synthetic date images. No dataset or previous notebook is required. For Day 2, start with Lab 2B to finish the classifier comparison, then move on to boxes and masks. Save any reports and model weights you want to keep before disconnecting.
+- **Day 1** · Use a CPU for Lab 1 and a GPU for Lab 2 if available.
+- **Day 2** · Select a GPU under **Runtime → Change runtime type**. Start with Lab 2B, then move on to boxes and masks.
+- **Day 3** · Both labs run on CPU. Lab 5 prepares the label audit. Lab 6 includes predictions from four YOLO11s runs and an optional GPU retraining exercise for Hour 5.
+
+Save any reports and model weights you want to keep before disconnecting.

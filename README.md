@@ -25,3 +25,18 @@ Open a lab in Colab and choose **Runtime → Run all**. Each notebook generates 
 - **Day 4** · Use a CPU for Lab 7. The notebook includes compact model weights and saves your timing and accuracy results in `BENCHMARKS.md`.
 
 Save any reports and model weights you want to keep before disconnecting.
+
+## Capstone project
+
+**Submit your team project on GitHub.** The project counts for 100% of the course assessment.
+
+[Open the capstone starter](https://github.com/snow10100/sda-aie-212-capstone) · [Find datasets and models](https://github.com/snow10100/sda-aie-212-capstone/blob/main/RESOURCES.md)
+
+Everyone needs an active GitHub account. [Sign up](https://github.com/signup) and verify your email if needed. A [fork](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo) is your own copy of a project on GitHub.
+
+1. **Create one team copy.** One member opens the [capstone starter](https://github.com/snow10100/sda-aie-212-capstone), selects **Fork**, chooses their account under **Owner**, names the project and selects **Create fork**. Share the new page with the group. This is the **team link**.
+2. **Make personal copies.** Everyone else opens the **team link** from step 1. Check that your teammate’s username appears before the project name. Select **Fork**, choose your own account and select **Create fork**.
+3. **Finish the team copy.** Add the project files, fill in the `README.md` template and keep the course name and SDAIA Academy link at the bottom. Use **Commit changes** to save each update with a short description. Changes in personal copies do not appear in the team copy automatically.
+4. **Submit the team link from step 1.** Open it in a private browser window first to check that the finished files and instructions are visible.
+
+To bring a personal copy up to date, open it and select [**Sync fork**](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/syncing-a-fork) → **Update branch** if GitHub offers the update. Review any edits in your copy before syncing.

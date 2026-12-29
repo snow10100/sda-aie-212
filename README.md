@@ -15,12 +15,13 @@
 | [Day 2](day-02/) | [Lab 4 · Segment defects and measure damage](day-02/lab-04-surface-segmentation.ipynb) | [![Open Lab 4 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-02/lab-04-surface-segmentation.ipynb) |
 | [Day 3](day-03/) · Slides 86–123 | [Lab 5 · Audit labels and release dataset v2](day-03/lab-05-label-audit.ipynb) | [![Open Lab 5 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-03/lab-05-label-audit.ipynb) |
 | [Day 3](day-03/) | [Lab 6 · Evaluate detections and compare retraining runs](day-03/lab-06-evaluation.ipynb) | [![Open Lab 6 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-03/lab-06-evaluation.ipynb) |
-| [Day 4](day-04/) · Slides 124–158 | Deployment and capstone | Coming soon |
+| [Day 4](day-04/) · Slides 124–158 | [Lab 7 · Export, optimise and benchmark edge models](day-04/lab-07-edge-deployment.ipynb) | [![Open Lab 7 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/snow10100/sda-aie-212/blob/main/day-04/lab-07-edge-deployment.ipynb) |
 
 Open a lab in Colab and choose **Runtime → Run all**. Each notebook generates its own synthetic date images. No dataset upload or earlier notebook is required.
 
 - **Day 1** · Use a CPU for Lab 1 and a GPU for Lab 2 if available.
 - **Day 2** · Select a GPU under **Runtime → Change runtime type**. Start with Lab 2B, then move on to boxes and masks.
 - **Day 3** · Both labs run on CPU. Lab 5 prepares the label audit. Lab 6 includes predictions from four YOLO11s runs and an optional GPU retraining exercise for Hour 5.
+- **Day 4** · Use a CPU for Lab 7. The notebook includes compact model weights and saves your timing and accuracy results in `BENCHMARKS.md`.
 
 Save any reports and model weights you want to keep before disconnecting.

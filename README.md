@@ -34,4 +34,4 @@ Save any reports and model weights you want to keep before disconnecting.
 
 1. **Create one team copy.** One member opens the [capstone starter](https://github.com/snow10100/sda-aie-212-capstone), clicks **Fork**, chooses their account under **Owner**, names the project and clicks **Create fork**. Share the new page’s URL with the group. This is the **team link**.
 2. **Make personal copies.** Everyone else opens the **team link** from step 1. Check that your teammate’s username appears before the project name. Click **Fork**, choose your own account and click **Create fork**.
-3. **Submit the team link from step 1.** Check that the team copy contains the finished project and README. Changes in personal copies do not appear there automatically.
+3. **Merge all commits and push them.** Check that the team copy contains the finished project and README. Changes in personal copies do not appear there automatically.
